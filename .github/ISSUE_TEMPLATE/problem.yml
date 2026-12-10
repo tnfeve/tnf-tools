@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: TNF Tools version
-      description: Settings → About shows it.
+      description: Settings → General shows it.
       placeholder: "1.0.15"
     validations:
       required: true
