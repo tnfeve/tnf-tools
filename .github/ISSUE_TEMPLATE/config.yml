@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/TNFEVE/tnf-tools/security/advisories/new
+    about: Use this instead of a public issue for anything that could put someone's account or PC at risk.
+  - name: Documentation
+    url: https://watch.tnfeve.com/tools-docs
+    about: The full guide to every feature. Sign-in with an alliance character is required.

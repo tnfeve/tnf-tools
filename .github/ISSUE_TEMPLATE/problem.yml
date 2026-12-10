@@ -1,0 +1,49 @@
+name: Report a problem
+description: Something in TNF Tools is not working as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Do not paste log files, screenshots of chat or intel, character or system names you would not post in public, or anything from Settings that looks like a key or token. Describe the problem in your own words; if a log is needed you will be asked for the relevant lines.
+  - type: input
+    id: version
+    attributes:
+      label: TNF Tools version
+      description: Settings → About shows it.
+      placeholder: "1.0.15"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - Installing or updating
+        - Dashboard or Settings
+        - Multi-Preview (thumbnails, hotkeys, switching)
+        - Bounty
+        - DPS
+        - Alerts
+        - Intel
+        - Fleet command (FC dock)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repeat
+    attributes:
+      label: Does it happen every time?
+      description: If you can make it happen again, list the steps.
+  - type: input
+    id: clients
+    attributes:
+      label: How many EVE clients were running?
+      placeholder: "4"
